@@ -1,1 +1,61 @@
+# RegulationFlow — conservative local-data exclusions
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
 .ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Healthcare data and exports (including synthetic data until reviewed)
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.xlsm
+*.parquet
+*.feather
+*.jsonl
+*.db
+*.sqlite
+*.sqlite3
+*.zip
+*.7z
+*.gz
+cleaned_datasets/
+regulationflow_final_dataset/
+
+# Notebooks and documentation may contain sensitive outputs or context.
+# Review and explicitly approve individual files before tracking them.
+*.ipynb
+documentation/
+*.pdf
+*.docx
+*.doc
+
+# Model artifacts and logs may contain sensitive information
+*.pkl
+*.pickle
+*.joblib
+*.onnx
+models/
+logs/
+*.log
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
